@@ -17,6 +17,14 @@ final door.
 [latest release](https://github.com/miguelrg14/Horror-Project/releases/latest).
 The original team page is on [itch.io](https://lucasgarcia002.itch.io/horror-project).
 
+### Trailer
+
+[![Horror Project trailer (YouTube)](https://img.youtube.com/vi/vVJ0DhUESY4/hqdefault.jpg)](https://www.youtube.com/watch?v=vVJ0DhUESY4)
+
+*Click the image to watch the trailer on YouTube.*
+
+### Screenshots
+
 ![Main menu](docs/screenshots/01-main-menu.jpg)
 
 | Level 1 | Pause menu |
