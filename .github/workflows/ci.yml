@@ -93,6 +93,8 @@ jobs:
           UNITY_SERIAL: ${{ steps.licence.outputs.serial }}
         with:
           projectPath: ${{ env.PROJECT_PATH }}
+          # Unity 6000.7+ editor images are only published in the GameCI 4.x image series
+          containerRegistryImageVersion: '4'
           testMode: all
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           checkName: Unity test results
@@ -108,6 +110,8 @@ jobs:
           UNITY_SERIAL: ${{ steps.licence.outputs.serial }}
         with:
           projectPath: ${{ env.PROJECT_PATH }}
+          # Unity 6000.7+ editor images are only published in the GameCI 4.x image series
+          containerRegistryImageVersion: '4'
           testMode: all
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           checkName: Unity test results (retry)
@@ -161,6 +165,8 @@ jobs:
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         with:
           projectPath: ${{ env.PROJECT_PATH }}
+          # Unity 6000.7+ editor images are only published in the GameCI 4.x image series
+          containerRegistryImageVersion: '4'
           targetPlatform: ${{ matrix.targetPlatform }}
           buildName: ${{ env.BUILD_NAME }}
           versioning: None
@@ -172,6 +178,8 @@ jobs:
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         with:
           projectPath: ${{ env.PROJECT_PATH }}
+          # Unity 6000.7+ editor images are only published in the GameCI 4.x image series
+          containerRegistryImageVersion: '4'
           targetPlatform: ${{ matrix.targetPlatform }}
           buildName: ${{ env.BUILD_NAME }}
           versioning: None
